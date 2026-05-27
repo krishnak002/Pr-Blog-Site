@@ -90,6 +90,5 @@
       "ingredients": "Cumque odio nobis re",
       "category": "Breakfast"
     }
-  ],
-  "$schema": "./node_modules/json-server/schema.json"
+  ]
 }
