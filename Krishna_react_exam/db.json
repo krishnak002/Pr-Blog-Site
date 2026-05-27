@@ -1,0 +1,95 @@
+{
+  "recipes": [
+    {
+      "id": "HOqBkOy9uGE",
+      "title": "Dignissimos et optio",
+      "ingredients": "Mollitia recusandae",
+      "category": "Duis eu corrupti im"
+    },
+    {
+      "id": "a09n1-tFL9k",
+      "title": "Et hic officia illum",
+      "ingredients": "Quae non est dolorem",
+      "category": "Tempor perferendis e"
+    },
+    {
+      "id": "JU_R6zz-CZ0",
+      "title": "Velit quaerat est au",
+      "ingredients": "Rerum corporis dolor",
+      "category": "Voluptatem Cillum a"
+    },
+    {
+      "id": "0JowMFfE6ng",
+      "title": "Temporibus eaque sim",
+      "ingredients": "Quaerat voluptatem ",
+      "category": "Dinner"
+    },
+    {
+      "id": "IoN72xdb90w",
+      "title": "Sint dolore aut cons",
+      "ingredients": "Velit delectus nisi",
+      "category": "Breakfast"
+    },
+    {
+      "id": "WZhrH7JLtfg",
+      "title": "Sapiente est ipsum c",
+      "ingredients": "Consequatur cum dol",
+      "category": "Dessert"
+    },
+    {
+      "id": "3cl8di_6nwY",
+      "title": "Vel consectetur qui ",
+      "ingredients": "Dolor et incididunt ",
+      "category": "Lunch"
+    },
+    {
+      "id": "-CmSmgc0ObM",
+      "title": "Soluta odit delectus",
+      "ingredients": "Assumenda aut vel pa",
+      "category": "Dinner"
+    },
+    {
+      "id": "CGQjD2cvCOU",
+      "title": "Esse eveniet rem i",
+      "ingredients": "Sed qui sed ex labor",
+      "category": "Lunch"
+    },
+    {
+      "id": "csK8Jc4OQuk",
+      "title": "Laboris iure veniam",
+      "ingredients": "Vel eos amet dolor ",
+      "category": "Lunch"
+    },
+    {
+      "id": "gB1Wfd5jdoo",
+      "title": "Molestiae ut ullam o",
+      "ingredients": "Aliqua Ut dolore nu",
+      "category": "Dinner"
+    },
+    {
+      "id": "dvgFupOOO8A",
+      "title": "Dolor repudiandae de",
+      "ingredients": "Exercitationem exped",
+      "category": "Breakfast"
+    },
+    {
+      "id": "FCcI6DG5drY",
+      "title": "Laborum voluptas dol",
+      "ingredients": "Vero qui quod et dol",
+      "category": "Dinner"
+    },
+    {
+      "id": "bypOSJoM4-E",
+      "title": "Illum possimus mag",
+      "ingredients": "Velit natus ex natus",
+      "category": "Dessert"
+    },
+    {
+      "id": "JCel00E2SnQ",
+      "title": "Recusandae Rerum si",
+      "ingredients": "Cumque odio nobis re",
+      "category": "Breakfast"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
