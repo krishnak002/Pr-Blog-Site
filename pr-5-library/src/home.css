@@ -1,0 +1,9 @@
+.counter-card {
+    border-radius: 10px;
+    background: #f8f9fa;
+    transition: 0.3s;
+}
+
+.counter-card:hover {
+    transform: scale(1.05);
+}
